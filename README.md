@@ -1,4 +1,3 @@
-[vpn-setup-guide.md](https://github.com/user-attachments/files/35740789/vpn-setup-guide.md)
 # Self-Hosted L2TP/IPSec VPN Setup Guide
 ### Remote Access VPN on TP-Link Omada Router (ER605 / ER7206)
 
